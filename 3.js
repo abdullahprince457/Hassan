@@ -4,11 +4,13 @@ console.log("User authentication")
 
 const username = "Abdullah"
 const password = "1234"
+const correctUsername = "Abdullah"
+const correctPassword = "1234"
 
 {
     // typeChecking
     const usernameValid = typeof username === "string"
-    const passwordValid = typeof username === "string"
+    const passwordValid = typeof password === "string"
 
     // stricly equailty 
 
