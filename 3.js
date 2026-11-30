@@ -3,7 +3,7 @@ console.log("User authentication")
 //user input
 
 const username = "Abdullah"
-const password = "12345"
+const password = "1234"
 
 {
     // typeChecking
@@ -40,10 +40,10 @@ console.log(1234 === "1234") //false
 
 function validateInput(value , expectedType  ){
     if(typeof value !== expectedType){
-        return "Rejected : Incorrect data "]
+        return "Rejected : Incorrect data "
 
     }
     return "Accepted data type "
 }
-console.log(validateInput("Abdullah " , "string"))
+console.log(validateInput("Abdullah" , "string"))
 console.log(validateInput(1234 , "string"))
